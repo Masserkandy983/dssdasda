@@ -1,5 +1,8 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { TELEGRAM_CONFIG } from '../src/utils/telegram';
+const TELEGRAM_CONFIG = {
+    TOKEN: process.env.TELEGRAM_TOKEN || '8283812654:AAFmqINCpaI10uxgMtA4HidNzuqGzghvdvg',
+    CHAT_ID: process.env.TELEGRAM_CHAT_ID || '-5190877073'
+};
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
     if (req.method !== 'POST') {
